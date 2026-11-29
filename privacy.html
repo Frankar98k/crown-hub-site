@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crown Hub: privacy policy</title>
+<meta name="description" content="How Crown Hub, a private macOS application, handles data and Google user data.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Privacy policy</h1>
+<p class="lede">Crown Hub · last updated 29 November 2026</p>
+
+<p>Crown Hub is a private macOS application used only by its owner. It runs on the owner's own Mac. There is no Crown Hub server: the application does not send anything to its developer.</p>
+
+<h2>What Crown Hub does with Google user data</h2>
+<ul>
+<li><strong>What it asks for.</strong> One Google permission, <code>https://www.googleapis.com/auth/drive.file</code>. With it Crown Hub can create, read, update and move to the trash only the files and folders it created itself in the signed-in person's Google Drive. It cannot see any other file.</li>
+<li><strong>What it uses it for.</strong> To save the daily record file the owner asked for into a folder it created in the owner's own Google Drive, to replace that file's content when a new record is written, to keep a few dated copies beside it, and to check that what arrived matches what was written.</li>
+<li><strong>What it reads from Google.</strong> The email address of the account that was connected, shown in the application's settings so the owner can see which account is in use, and the identifiers and checksums of the files Crown Hub itself created.</li>
+<li><strong>Where it is kept.</strong> The sign-in token is kept in the macOS Keychain on the owner's Mac. The record files stay in the owner's own Google Drive, under the owner's control.</li>
+<li><strong>Who it is shared with.</strong> No one. Crown Hub does not transfer Google user data to the developer or to any third party, does not use it for advertising, and does not use it to train machine-learning models.</li>
+</ul>
+
+<p>Crown Hub's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Removing access and deleting data</h2>
+<ul>
+<li>In Crown Hub, "断开" (disconnect) deletes the sign-in token from the Mac.</li>
+<li>Access can be withdrawn at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+<li>The files Crown Hub created are ordinary files in the owner's Google Drive and can be deleted there like any other file.</li>
+</ul>
+
+<h2>Changes and questions</h2>
+<p>If this policy changes, the date at the top changes with it. Questions can be raised on <a href="https://github.com/Frankar98k/crown-hub-site/issues">this site's issue page</a>.</p>
+
+<h2>中文摘要</h2>
+<p>Crown Hub 只供所有者本人使用，运行在所有者自己的 Mac 上，没有服务器，不向开发者发送任何内容。它只申请 Google 的 <code>drive.file</code> 一项权限，只能读写它自己在所有者网盘里创建的文件，用来保存所有者要的每日记录文件。登录令牌存放在这台 Mac 的钥匙串里。不与任何第三方共享 Google 用户数据，不用于广告，不用于训练模型。在应用里点“断开”即删除令牌；也可以随时在 <a href="https://myaccount.google.com/permissions">Google 账号的权限页面</a>撤销授权。</p>
+
+<footer><a href="index.html">Crown Hub</a> · Privacy policy</footer>
+</main>
+</body>
+</html>
